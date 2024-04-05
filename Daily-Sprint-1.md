@@ -1,3 +1,3 @@
-| Fecha | hora | evidencia | conocimientos |
+| Fecha | hora | evidencia | novedades |
 --------|------|-----------|---------------|
-|       |      |           |               |
+|    04/04/2024   |  20:40    |           |      N/A         |
