@@ -1,3 +1,1 @@
-| Fecha | hora | evidencia | conocimientos |
---------|------|-----------|---------------|
-|       |      |           |               |
+RENTA DE VIVIENDA POR DIAS - GESTION DE DUEÑOS
