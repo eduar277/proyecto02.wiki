@@ -11,5 +11,5 @@ Diseño UML
 * [Diseño UML de la solución](DiseñoUMLdelasolución)
 ----
 Sprint 1
-* [Dailys 1](Sprint1)
-* [Rivew](Sprint1)
+* [Dailys 1](Dailys1)
+* [Rivew](Rivew)
