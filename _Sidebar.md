@@ -13,3 +13,6 @@ Diseño UML
 Sprint 1
 * [Dailys 1](Dailys1)
 * [Rivew](Rivew)
+
+Sprint 2
+* [Dailys 2](Dailys2)
